@@ -1,0 +1,22 @@
+{
+  "name": "datocms-plugin-supplement-claim-check",
+  "version": "1.0.0",
+  "description": "Checks supplement copy while you type: highlights wording that reads like a disease claim and tells you if the FDA disclaimer is missing.",
+  "homepage": "https://biomixa.com/",
+  "repository": { "type": "git", "url": "git+https://github.com/biomixa/datocms-plugin-supplement-claim-check.git" },
+  "bugs": { "url": "https://github.com/biomixa/datocms-plugin-supplement-claim-check/issues" },
+  "author": "BIOMIXA",
+  "license": "MIT",
+  "type": "module",
+  "keywords": ["datocms-plugin", "datocms", "field-addon", "dietary-supplement", "structure-function-claims", "fda-disclaimer", "content-check"],
+  "datoCmsPlugin": {
+    "title": "Supplement Claim Check",
+    "coverImage": "docs/cover-1200x800.png",
+    "previewImage": "docs/preview.png",
+    "entryPoint": "dist/index.html",
+    "permissions": []
+  },
+  "files": ["dist", "docs/cover-1200x800.png", "docs/preview.png", "README.md", "LICENSE"],
+  "scripts": { "build": "node scripts/build.mjs", "test": "node --test test/" },
+  "devDependencies": { "datocms-plugin-sdk": "^2.5.0", "esbuild": "^0.25.0" }
+}
